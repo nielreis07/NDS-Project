@@ -75,7 +75,7 @@ O projeto tem como objetivo proporcionar uma experiência consistente em diferen
 
 ## 👨‍💻 Desenvolvimento
 
-Projeto desenvolvido por **João**, como parte dos estudos e desenvolvimento prático em programação e desenvolvimento web.
+Projeto desenvolvido por **João** e **Pedro**, como parte dos estudos e desenvolvimento prático em programação e desenvolvimento web.
 
 ---
 
