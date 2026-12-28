@@ -1,0 +1,15 @@
+#planos
+#contato
+#horarios
+
+estrutura da academia
+"depoimento"
+avaliaçao google
+
+ancoras(
+inicio
+planos
+horarios
+)
+
+nos siga
