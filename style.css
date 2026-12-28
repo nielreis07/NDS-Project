@@ -29,8 +29,11 @@ header {
 }
 
 body {
+    background-color: black;
     background-color: gainsboro rgb(168, 159, 73);
+    background-color: gray
 }
+
 
 span {
     color: rgb(0, 211, 0);
